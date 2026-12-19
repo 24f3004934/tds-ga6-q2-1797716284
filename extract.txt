@@ -1,0 +1,5 @@
+import requests
+import json
+
+# Instructions and python script to fetch and parse chart data
+print('Fetching chart data...')
